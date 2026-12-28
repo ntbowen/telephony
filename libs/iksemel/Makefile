@@ -14,7 +14,7 @@ PKG_RELEASE:=2
 PKG_SOURCE_PROTO:=git
 PKG_SOURCE_URL:=https://github.com/meduketto/iksemel
 PKG_SOURCE_VERSION:=03c0e84674d85a66c0bf945bda37df5b69df04d9
-PKG_MIRROR_HASH:=skip
+PKG_MIRROR_HASH:=e33ccc8feadf2dceb2d615c09552b538fe981140c334af938e5eef9f8ad6946e
 
 PKG_FIXUP:=autoreconf
 

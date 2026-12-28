@@ -6,13 +6,13 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=freeswitch
-PKG_VERSION:=1.11.1
+PKG_VERSION:=1.11.5
 PKG_RELEASE:=3
 PKG_MAINTAINER:=
 
 PKG_SOURCE:=freeswitch-$(PKG_VERSION).-release.tar.xz
 PKG_SOURCE_URL:=https://files.freeswitch.org/releases/freeswitch
-PKG_HASH:=ed4e6ecc6a6ee0bcbc068f33cf3e5d1b83d7ad26c3a98feaebb1b2ab22d5adf4
+PKG_HASH:=3554842f6137f22b86ec49cd749847f52a58388466742e387b86e9459e74a392
 
 PKG_CPE_ID:=cpe:/a:freeswitch:freeswitch
 

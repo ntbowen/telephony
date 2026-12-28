@@ -9,7 +9,7 @@ include $(TOPDIR)/rules.mk
 
 PKG_NAME:=sngrep
 
-PKG_VERSION:=1.8.3
+PKG_VERSION:=1.10.1
 PKG_RELEASE:=1
 
 PKG_MAINTAINER:=
@@ -19,7 +19,7 @@ PKG_CPE_ID:=cpe:/a:irontec:sngrep
 
 PKG_SOURCE:=$(PKG_NAME)-$(PKG_VERSION).tar.gz
 PKG_SOURCE_URL:=https://github.com/irontec/sngrep/releases/download/v$(PKG_VERSION)
-PKG_HASH:=794224f4cd08978a6115a767e9945f756fdf7cbc7c1a34eabca293e0293b21b8
+PKG_HASH:=ea7c0d19a9a9bc43f475483680142cd63696cc387130a3edbe47e725c112487f
 
 PKG_FIXUP:=autoreconf
 PKG_BUILD_PARALLEL:=1

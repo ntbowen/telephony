@@ -9,12 +9,12 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=kamailio
-PKG_VERSION:=6.1.3
+PKG_VERSION:=6.1.6
 PKG_RELEASE:=2
 
 PKG_SOURCE_URL:=https://github.com/kamailio/kamailio/archive/refs/tags/
 PKG_SOURCE:=$(PKG_VERSION).tar.gz
-PKG_HASH:=02caf76b0064e0c08fe8c14cbeeb6bb14b917ceed8e3644f692bca38d8f639e5
+PKG_HASH:=c511b208e59da9fe0e008545aacfca7fb55cdb4fa6fc2d04236f07dcc4de99a7
 PKG_BUILD_FLAGS:=no-mips16
 
 PKG_LICENSE:=GPL-2.0+

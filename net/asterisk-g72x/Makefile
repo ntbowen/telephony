@@ -8,12 +8,12 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=asterisk-g72x
-PKG_VERSION:=1.4.4
+PKG_VERSION:=1.4.5
 PKG_RELEASE:=1
 
 PKG_SOURCE:=asterisk-g72x-$(PKG_VERSION).tar.bz2
 PKG_SOURCE_URL:=http://asterisk.hosting.lv/src/
-PKG_HASH:=f44bf2758c68e4c14775f99bca2c8b1719f736f1c5ae5c47e2237f36681a795d
+PKG_HASH:=f03cc2e4181b5b67b8bf7abd3f2e9a326b475185ab0d261a7108008f545ce1a2
 
 PKG_FIXUP:=autoreconf
 PKG_INSTALL:=1
